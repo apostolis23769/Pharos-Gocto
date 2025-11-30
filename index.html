@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gocto (GOCTO) – Pharos Atlantic Token</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Giant octopus hugging lighthouse — Gocto (GOCTO) token on Pharos Atlantic." />
+  <style>
+    :root {
+      --bg: #050816;
+      --bg-soft: #0b1220;
+      --accent: #36c5f0;
+      --accent-soft: #1f2937;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --danger: #f97373;
+      --card: #020617;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #0f172a, #020617);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .banner {
+      width: 100%;
+      max-height: 260px;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+    }
+    .banner img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      flex: 1;
+    }
+    .card {
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.94), rgba(15, 23, 42, 0.6));
+      border-radius: 20px;
+      padding: 1.5rem;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      backdrop-filter: blur(16px);
+    }
+    .header {
+      display: flex;
+      gap: 1.25rem;
+      align-items: center;
+      margin-bottom: 1.25rem;
+    }
+    .logo {
+      width: 80px;
+      height: 80px;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 2px solid rgba(148, 163, 184, 0.5);
+      flex-shrink: 0;
+    }
+    .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .title {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .title-main {
+      font-size: 1.7rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .pill {
+      font-size: 0.8rem;
+      padding: 0.14rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(15, 118, 110, 0.2);
+      border: 1px solid rgba(34, 197, 187, 0.4);
+      color: #a5f3fc;
+    }
+    .symbol {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .description {
+      margin-bottom: 1rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.6fr);
+      gap: 1.25rem;
+      margin-top: 0.5rem;
+    }
+    .section {
+      background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.95));
+      border-radius: 16px;
+      padding: 1rem;
+      border: 1px solid rgba(51, 65, 85, 0.8);
+    }
+    .section-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.78rem;
+      word-break: break-all;
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 10px;
+      padding: 0.5rem 0.6rem;
+      border: 1px solid rgba(51, 65, 85, 0.9);
+      color: #e5e7eb;
+    }
+    .label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+    .value {
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.7rem;
+    }
+    .btn {
+      border-radius: 999px;
+      padding: 0.45rem 0.9rem;
+      font-size: 0.8rem;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      cursor: pointer;
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, #0ea5e9, #22c55e);
+      border-color: transparent;
+      color: #0b1120;
+      font-weight: 600;
+    }
+    .btn:hover {
+      filter: brightness(1.08);
+    }
+    .footer {
+      text-align: center;
+      padding: 0.8rem 1rem 1.2rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    @media (max-width: 720px) {
+      .header {
+        flex-direction: row;
+        align-items: center;
+      }
+      .grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <img src="https://raw.githubusercontent.com/apostolis23769/Pharos-Gocto/main/banner.png" alt="Gocto banner" />
+  </div>
+
+  <main class="container">
+    <section class="card">
+      <header class="header">
+        <div class="logo">
+          <img src="https://raw.githubusercontent.com/apostolis23769/Pharos-Gocto/main/logo.png" alt="Gocto logo" />
+        </div>
+        <div class="title">
+          <div class="title-main">
+            Gocto
+            <span class="pill">GOCTO · Pharos Atlantic</span>
+          </div>
+          <div class="symbol">Giant octopus hugging lighthouse — experimental token on Pharos Atlantic (chainId 688689).</div>
+        </div>
+      </header>
+
+      <p class="description">
+        Gocto (GOCTO) is an experimental token deployed on the Pharos Atlantic network (chainId 688689). This page summarizes
+        the on-chain details and metadata used by dApps, wallets and explorers.
+      </p>
+
+      <div class="grid">
+        <div class="section">
+          <div class="section-title">On-chain details</div>
+          <div class="label">Contract address</div>
+          <div class="mono" id="contract-address">
+            0x2c28866C3589BA78a6a605Ff821DB4426c0141e9
+          </div>
+
+          <div class="btn-row">
+            <button class="btn primary" onclick="copyAddress()">
+              📋 Copy address
+            </button>
+            <a class="btn" href="https://raw.githubusercontent.com/apostolis23769/Pharos-Gocto/main/gocto-tokenlist.json" target="_blank" rel="noopener noreferrer">
+              📄 Token list JSON
+            </a>
+            <a class="btn" href="https://github.com/apostolis23769/Pharos-Gocto" target="_blank" rel="noopener noreferrer">
+              💾 GitHub repo
+            </a>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title">Token metadata</div>
+          <div class="label">Name</div>
+          <div class="value">Gocto</div>
+
+          <div class="label">Symbol</div>
+          <div class="value">GOCTO</div>
+
+          <div class="label">Network</div>
+          <div class="value">Pharos Atlantic (EVM, chainId 688689)</div>
+
+          <div class="label">Decimals</div>
+          <div class="value">18</div>
+
+          <div class="label">Logo URI</div>
+          <div class="mono">
+            https://raw.githubusercontent.com/apostolis23769/Pharos-Gocto/main/logo.png
+          </div>
+
+          <div class="label">Banner URI</div>
+          <div class="mono">
+            https://raw.githubusercontent.com/apostolis23769/Pharos-Gocto/main/banner.png
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Gocto (GOCTO) · Pharos Atlantic testnet · This page is informational only.
+  </footer>
+
+  <script>
+    function copyAddress() {
+      const text = "0x2c28866C3589BA78a6a605Ff821DB4426c0141e9";
+      navigator.clipboard.writeText(text).then(
+        () => alert("Contract address copied to clipboard!"),
+        () => alert("Could not copy, please copy manually.")
+      );
+    }
+  </script>
+</body>
+</html>

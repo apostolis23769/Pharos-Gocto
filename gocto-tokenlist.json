@@ -1,0 +1,26 @@
+{
+  "name": "Gocto Token List",
+  "logoURI": "https://raw.githubusercontent.com/apostolis23769/Pharos-Gocto/main/logo.png",
+  "keywords": ["gocto", "pharos", "atlantic"],
+  "timestamp": "2025-02-15T00:00:00+00:00",
+  "tokens": [
+    {
+      "chainId": 688689,
+      "address": "0x2c28866C3589BA78a6a605Ff821DB4426c0141e9",
+      "name": "Gocto",
+      "symbol": "GOCTO",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/apostolis23769/Pharos-Gocto/main/logo.png",
+      "extensions": {
+        "bannerURI": "https://raw.githubusercontent.com/apostolis23769/Pharos-Gocto/main/banner.png",
+        "website": "https://github.com/apostolis23769/Pharos-Gocto",
+        "description": "Giant octopus hugging lighthouse — Gocto token on Pharos Atlantic testnet."
+      }
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}
